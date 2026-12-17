@@ -53,6 +53,13 @@
   `is_type_of = [role = "user", content: array, sent: Date]`.
   [#PRNUM](https://github.com/wasm-bindgen/wasm-bindgen/pull/PRNUM)
 
+* `#[wasm_bindgen(is_type_of = ...)]` is also an attribute of a tuple variant
+  of a dynamic union, which is then read by that test in place of the test of
+  its type. It tells apart two types of a union whose own tests both pass, as
+  in `#[wasm_bindgen(is_type_of = [content: array])] Message(Message)` ahead
+  of `EasyMessage(EasyMessage)`.
+  [#PRNUM](https://github.com/wasm-bindgen/wasm-bindgen/pull/PRNUM)
+
 * Added `aarch64-pc-windows-msvc` release artifacts.
   [#5439](https://github.com/wasm-bindgen/wasm-bindgen/pull/5439)
 
