@@ -46,6 +46,13 @@
   variants of a dynamic union tell such a type from others.
   [#5532](https://github.com/wasm-bindgen/wasm-bindgen/pull/5532)
 
+* A test of an `is_type_of` that runs in JS also takes the kind of value a
+  property holds, as `name: kind`: `string`, `number`, `boolean` and `bigint`
+  for what `typeof` tells, `array` for `Array.isArray`, and any other path for
+  a class the property is an instance of, as in
+  `is_type_of = [role = "user", content: array, sent: Date]`.
+  [#PRNUM](https://github.com/wasm-bindgen/wasm-bindgen/pull/PRNUM)
+
 * Added `aarch64-pc-windows-msvc` release artifacts.
   [#5439](https://github.com/wasm-bindgen/wasm-bindgen/pull/5439)
 
